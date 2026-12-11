@@ -57,6 +57,8 @@ Endings other than normal: DGX Spark T5 r2 hit the 150-minute limit, DGX Spark T
 
 **Second model: Nemotron 3.5 Super VL on DGX Spark** (18 trials + 6 with full reasoning, same conditions): see [`results/nemotron-3.5-super-vl/`](results/nemotron-3.5-super-vl/). Short version: finishes every run, best coding score we have measured, but drops `ssh` mid-task and under-reports the servers.
 
+**Ryzen AI Max+ 395 (GMKtec EVO-X2): Qwen4-35B-A3B + Gufo 0.40.0 vs. Qwen3.8-Flash-Next + Strata 0.2.18** (18 trials each, OpenCode 2.4.5, thinking `high`): see [`results/ryzen-ai-max-395/`](results/ryzen-ai-max-395/). Short version: Flash-Next + Strata scored 5 points higher on the sum of medians (161 vs. 156 of 166), mainly on T1 and T2; Gufo was faster on 4 of 6 tasks.
+
 ## How it works
 
 ```

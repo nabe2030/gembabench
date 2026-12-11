@@ -71,6 +71,8 @@ Aider Polyglot や SWE-bench は、モデルがコードを読み書きする力
 
 **2 つ目のモデル: DGX Spark での Nemotron 3.5 Super VL**（18 本＋思考最大の 6 本、同じ条件）: [`results/nemotron-3.5-super-vl/`](results/nemotron-3.5-super-vl/)（英語）。解説の記事（日本語）: https://qiita.com/nabe2030/items/fe4261db16d9b269a8e0
 
+**Ryzen AI Max+ 395（GMKtec EVO-X2）での Qwen4-35B-A3B＋Gufo 0.40.0 と Qwen3.8-Flash-Next＋Strata 0.2.18**（各 18 本、OpenCode 2.4.5、思考 `high`）: [`results/ryzen-ai-max-395/`](results/ryzen-ai-max-395/)（英語）。解説の記事（日本語）: https://qiita.com/nabe2030/items/52106ecb5ee2aaef9c09
+
 ## 仕組み
 
 ```
